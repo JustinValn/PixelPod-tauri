@@ -13,7 +13,6 @@
     "windows": [
       {
         "title": "ipod-music-player",
-        "transparent": true,
         "width": 500,
         "height": 600
       }
